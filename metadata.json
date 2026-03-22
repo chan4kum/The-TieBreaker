@@ -1,0 +1,5 @@
+{
+  "name": "The Tiebreaker",
+  "description": "AI-powered decision assistant with pros/cons, SWOT analysis, and multimodal generation.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
